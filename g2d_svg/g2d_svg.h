@@ -11,7 +11,7 @@ typedef struct {
     int r, g, b;
 } Color;
 
-void g2d_init_canvas(int w, int h, const char *filename);
+void g2d_init_canvas(Point size, const char *filename);
 void g2d_set_color(Color c, int width);
 
 void g2d_draw_line(Point p1, Point p2);

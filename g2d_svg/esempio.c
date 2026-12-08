@@ -22,12 +22,12 @@ static void draw_rings(Point center, float r, int depth) {
 }
 
 int main(void) {
-    g2d_init_canvas(500, 500, "esempio.svg");
+    Point full = {500, 500};
+    g2d_init_canvas(full, "esempio.svg");
 
     Color bg = {245, 245, 245};
     Color black = {0, 0, 0};
     Point origin = {0, 0};
-    Point full = {500, 500};
     Point center = {250, 250};
     Point label = {250, 460};
 

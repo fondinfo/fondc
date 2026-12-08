@@ -47,7 +47,7 @@ static void write_svg_text(FILE *f, const char *s) {
     }
 }
 
-void g2d_init_canvas(int w, int h, const char *filename) {
+void g2d_init_canvas(Point size, const char *filename) {
     g2d_close_canvas();
 
     if (filename == NULL || strcmp(filename, "-") == 0 || filename[0] == '\0') {
@@ -59,6 +59,8 @@ void g2d_init_canvas(int w, int h, const char *filename) {
     }
 
     if (out_file != NULL) {
+        int w = (int) size.x;
+        int h = (int) size.y;
         fprintf(out_file,
                 "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"%d\" height=\"%d\" viewBox=\"0 0 %d %d\">\n",
                 w, h, w, h);
