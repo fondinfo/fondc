@@ -4,6 +4,8 @@ a.out
 board_game
 test_board_game
 esempio
+engine
+prog
 __pycache__/
 *.pyc
 _*.csv
