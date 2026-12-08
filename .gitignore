@@ -1,0 +1,10 @@
+*.o
+*.out
+a.out
+board_game
+test_board_game
+esempio
+__pycache__/
+*.pyc
+_*.csv
+*.svg
