@@ -47,7 +47,7 @@ static void write_svg_text(FILE *f, const char *s) {
     }
 }
 
-void g2d_init_canvas(Point size, const char *filename) {
+void g2d_init_canvas(Point size, const char filename[]) {
     g2d_close_canvas();
 
     if (filename == NULL || strcmp(filename, "-") == 0 || filename[0] == '\0') {
@@ -121,7 +121,7 @@ void g2d_draw_polygon(const Point pts[], int n) {
     fprintf(out_file, " />\n");
 }
 
-void g2d_draw_text(const char *text, Point center, float size) {
+void g2d_draw_text(const char text[], Point center, float size) {
     if (out_file == NULL || text == NULL) {
         return;
     }
